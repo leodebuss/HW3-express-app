@@ -1,0 +1,14 @@
+<%- include("partials/header") %>
+
+<h2>Results</h2>
+
+<% characters.forEach(c => { %>
+  <div>
+    <h3><%= c.name %></h3>
+    <img src="<%= c.image %>" width="150">
+    <p>Status: <%= c.status %></p>
+    <p>Species: <%= c.species %></p>
+  </div>
+<% }) %>
+
+<%- include("partials/footer") %>

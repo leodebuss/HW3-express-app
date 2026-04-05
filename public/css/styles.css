@@ -1,0 +1,60 @@
+body {
+  font-family: Arial;
+  background-color: #83d2e4;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background: #3d373c;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+h1, h2 {
+  color: #333;
+  margin-left: 20px;
+}
+
+p {
+  margin-left: 20px;
+  line-height: 1.6;
+}
+
+form {
+  margin: 20px;
+}
+
+input {
+  padding: 8px;
+  width: 200px;
+}
+
+button {
+  padding: 8px;
+  background: blue;
+  color: white;
+  border: none;
+}
+
+div {
+  margin: 20px;
+  padding: 10px;
+  background: white;
+  border-radius: 5px;
+}
+
+img {
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #926f44;
+}

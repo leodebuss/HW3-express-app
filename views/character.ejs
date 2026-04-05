@@ -1,0 +1,10 @@
+<%- include("partials/header") %>
+
+<h2>Search Rick & Morty Character</h2>
+
+<form method="POST" action="/character">
+  <input type="text" name="name" placeholder="Enter name" required>
+  <button type="submit">Search</button>
+</form>
+
+<%- include("partials/footer") %>
